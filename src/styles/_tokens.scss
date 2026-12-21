@@ -1,0 +1,39 @@
+$forest: #173f35;
+$sage: #dde8d5;
+$ivory: #faf8f2;
+$orange: #f4a261;
+$charcoal: #202820;
+$white: #fff;
+$muted: #66736b;
+$line: #e3e5dc;
+$body: "DM Sans Variable", sans-serif;
+$display: "Fraunces Variable", Georgia, serif;
+$ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+@mixin tablet {
+  @media (max-width: 1000px) {
+    @content;
+  }
+}
+@mixin mobile {
+  @media (max-width: 650px) {
+    @content;
+  }
+}
+@mixin focus {
+  &:focus-visible {
+    outline: 2px solid #d88845;
+    outline-offset: 4px;
+  }
+}
+@mixin photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+@mixin icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}

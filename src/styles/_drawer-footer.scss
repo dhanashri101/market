@@ -1,0 +1,366 @@
+@use "tokens" as *;
+.footer {
+  background: $forest;
+  color: #dce8dd;
+  padding: 51px 0 20px;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 0.8fr 0.95fr 1.5fr;
+  gap: 35px;
+  padding-bottom: 42px;
+}
+.footer .brand {
+  color: $white;
+}
+.footer .brand-mark {
+  background: #dce8d5;
+  color: $forest;
+}
+.footer-brand p {
+  margin-top: 17px;
+  max-width: 210px;
+  color: #c6d5c9;
+  font-size: 13px;
+}
+.footer h3 {
+  font-size: 15px;
+  color: white;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+.footer-grid > div:not(.footer-brand) > a,
+.footer-grid > div:not(.footer-brand) > button {
+  display: block;
+  padding: 4px 0;
+  color: #cbd7cd;
+  font-size: 13px;
+  text-align: left;
+}
+.footer-grid > div > a:hover,
+.footer-grid > div > button:hover {
+  color: white;
+  text-decoration: underline;
+}
+.socials {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+.socials a,
+.socials button {
+  display: grid;
+  place-items: center;
+  color: #dce8dd;
+  width: 34px;
+  height: 34px;
+  border: 1px solid #ffffff3d;
+  border-radius: 50%;
+  padding: 0;
+}
+.socials a:hover,
+.socials button:hover {
+  background: #426658;
+}
+.newsletter h3 {
+  font-family: $display;
+  font-size: 23px;
+  font-weight: 450;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  margin-bottom: 9px;
+}
+.newsletter p {
+  font-size: 13px;
+  margin-bottom: 15px;
+  color: #cbd7cd;
+}
+.newsletter form {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #cbd7cd;
+  padding: 4px 0;
+}
+.newsletter input {
+  font-size: 13px;
+  background: none;
+  border: 0;
+  color: white;
+  padding: 9px 0;
+  flex: 1;
+  min-width: 0;
+}
+.newsletter input::placeholder {
+  color: #afc3b6;
+}
+.newsletter button {
+  color: white;
+  padding: 6px;
+}
+.footer-bottom {
+  border-top: 1px solid #ffffff2b;
+  padding-top: 17px;
+  display: flex;
+  justify-content: space-between;
+  gap: 13px;
+  color: #b7c9bd;
+  font-size: 11px;
+}
+.overlay-shell {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+}
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: #0d221db0;
+}
+.drawer {
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  background: $ivory;
+  width: min(470px, 100%);
+  display: flex;
+  flex-direction: column;
+  box-shadow: -10px 0 50px #0c241c30;
+}
+.drawer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid $line;
+  padding: 21px 24px;
+  gap: 12px;
+}
+.drawer-header h2 {
+  font-size: 27px;
+}
+.drawer-content {
+  flex: 1;
+  overflow: auto;
+  padding: 20px 24px;
+}
+.drawer-footer {
+  border-top: 1px solid $line;
+  background: #fff;
+  padding: 18px 24px;
+}
+.drawer-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  border-bottom: 1px solid $line;
+  padding: 17px 0;
+}
+.drawer-item > img {
+  width: 91px;
+  height: 94px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+.drawer-item-info {
+  flex: 1;
+  display: grid;
+  justify-items: start;
+  gap: 5px;
+}
+.drawer-item h3 {
+  font-size: 14px;
+  font-weight: 700;
+  color: $forest;
+}
+.drawer-item small {
+  font-size: 12px;
+  color: $muted;
+}
+.drawer-item strong {
+  font-size: 15px;
+  color: $forest;
+}
+.drawer-item .icon-btn {
+  padding: 3px;
+}
+.drawer-empty {
+  height: 100%;
+  min-height: 260px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 16px;
+  color: $forest;
+}
+.drawer-empty h3 {
+  font-family: $display;
+  font-size: 25px;
+  font-weight: 500;
+}
+.drawer-empty p {
+  color: $muted;
+  font-size: 14px;
+  max-width: 300px;
+}
+.delivery-progress {
+  background: $sage;
+  border-radius: 4px;
+  padding: 15px;
+  font-size: 12px;
+  color: $forest;
+  font-weight: 650;
+}
+.delivery-progress > div {
+  height: 5px;
+  background: #b9cbb5;
+  overflow: hidden;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+.delivery-progress i {
+  height: 100%;
+  background: $forest;
+  display: block;
+  transition: width 0.3s;
+}
+.summary-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 8px;
+  color: $forest;
+  font-size: 13px;
+}
+.summary-line.total {
+  border-top: 1px solid $line;
+  padding: 12px 0 8px;
+  margin-top: 11px;
+  font-size: 19px;
+}
+.panel-form {
+  display: grid;
+  gap: 11px;
+  color: $forest;
+}
+.panel-form p {
+  font-size: 14px;
+  color: $muted;
+  margin: 4px 0 10px;
+}
+.panel-form label {
+  font-weight: 650;
+  font-size: 13px;
+}
+.panel-form input {
+  width: 100%;
+  background: white;
+  border: 1px solid #c8d2c5;
+  border-radius: 4px;
+  padding: 12px;
+}
+.panel-form .btn {
+  margin-top: 12px;
+}
+.help-content h3,
+.checkout-review h3 {
+  color: $forest;
+  margin: 15px 0 8px;
+  font-size: 17px;
+}
+.help-content p,
+.checkout-review p {
+  color: $muted;
+  font-size: 14px;
+}
+.help-content details {
+  border-bottom: 1px solid $line;
+  padding: 15px 0;
+  color: $forest;
+  font-size: 14px;
+}
+.help-content summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+.help-content details p {
+  margin-top: 8px;
+}
+.demo-notice {
+  background: $sage;
+  display: flex;
+  gap: 12px;
+  padding: 15px;
+  font-size: 13px;
+  color: $forest;
+  border-radius: 5px;
+}
+.demo-notice svg {
+  flex-shrink: 0;
+}
+.checkout-review .text-link {
+  margin: 10px 0;
+}
+.toast {
+  position: fixed;
+  bottom: 25px;
+  left: 0;
+  right: 0;
+  margin-inline: auto;
+  width: max-content;
+  z-index: 110;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: $forest;
+  color: white;
+  padding: 12px 14px;
+  border-radius: 5px;
+  box-shadow: 0 5px 20px #173f3530;
+  font-size: 13px;
+  max-width: calc(100% - 30px);
+  white-space: nowrap;
+}
+.toast .icon-btn {
+  color: white;
+  padding: 4px;
+}
+@include tablet {
+  .footer-grid {
+    gap: 20px;
+    grid-template-columns: 1.1fr 0.9fr 1fr 1.35fr;
+  }
+}
+@include mobile {
+  .footer {
+    padding-top: 31px;
+  }
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 25px 17px;
+    padding-bottom: 24px;
+  }
+  .footer-brand,
+  .newsletter {
+    grid-column: 1/-1;
+  }
+  .footer-brand p {
+    max-width: none;
+  }
+  .footer-bottom {
+    font-size: 10px;
+    flex-direction: column;
+  }
+  .toast {
+    white-space: normal;
+    width: max-content;
+    font-size: 12px;
+    bottom: 12px;
+  }
+  .drawer-header,
+  .drawer-content,
+  .drawer-footer {
+    padding-inline: 18px;
+  }
+}
